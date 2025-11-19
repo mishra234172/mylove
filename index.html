@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>I'm Sorry</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Georgia', serif;
+      background: linear-gradient(to bottom right, #ffdde1, #ee9ca7);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    /* Floating hearts */
+    .heart-float {
+      position: absolute;
+      color: #ff6b81;
+      font-size: 25px;
+      animation: float 6s infinite ease-in-out;
+      opacity: 0.7;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(100vh) scale(1); }
+      100% { transform: translateY(-20vh) scale(1.5); }
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.85);
+      padding: 50px;
+      border-radius: 25px;
+      box-shadow: 0 6px 30px rgba(0,0,0,0.15);
+      max-width: 500px;
+      text-align: center;
+      backdrop-filter: blur(6px);
+      z-index: 5;
+    }
+
+    h1 {
+      color: #c0396b;
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 1.2rem;
+      color: #5a3b3b;
+      line-height: 1.6;
+    }
+
+    .heart-big {
+      font-size: 4rem;
+      margin: 20px 0;
+      animation: beat 1.2s infinite ease-in-out;
+    }
+
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.25); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Floating hearts -->
+  <div class="heart-float" style="left: 10%; animation-delay: 0s;">❤️<br>
+<button onclick="playMusic()" style="background:#c0396b; color:white; padding:12px 25px; border:none; border-radius:25px; font-size:1rem; cursor:pointer; margin-top:20px; box-shadow:0 4px 10px rgba(0,0,0,0.2);">Forgive Me ❤️</button>
+</div>
+  <div class="heart-float" style="left: 30%; animation-delay: 1s;">💗</div>
+  <div class="heart-float" style="left: 50%; animation-delay: 2s;">💕</div>
+  <div class="heart-float" style="left: 70%; animation-delay: 3s;">💖</div>
+  <div class="heart-float" style="left: 85%; animation-delay: 4s;">❤️</div>
+
+  <div class="card">
+    <!-- HER PHOTO -->
+    <img src="images/baby1.jpg" alt="Her Photo" style="width: 180px; height: 180px; object-fit: cover; border-radius: 50%; margin-bottom: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.2);">
+    <div class="heart-big">❤️</div>
+    <h1>I'm Really Sorry</h1>
+    <p>
+      I know I made mistakes, and I know I hurt you.
+      You mean more to me than words can ever explain.
+      Every moment with you has a place in my heart,
+      and the thought of losing you hurts more than anything.
+      <br><br>
+      I care for you deeply, truly, and honestly.
+      I hope you can give me a chance to fix things —
+      not because I deserve it, but because my heart still chooses you. ❤️
+    </p>
+  </div>
+
+  
+  <!-- Background Music -->
+  <!-- Background Music (will play only after button click) -->
+<audio id="bgMusic">
+  <source src="songs/song.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+  function playMusic() {
+    const music = document.getElementById('bgMusic');
+    music.play();
+    alert('Thank you... your forgiveness means everything to me ❤️');
+  }
+</script>
+</body>
+</html>
